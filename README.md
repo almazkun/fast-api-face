@@ -46,3 +46,15 @@ Returns a success response with the SVG and mask contours:
     "mask_contours": { 1: [...] }
 }
 ```
+
+
+# Challenges
+- Image rotation, some images are not aligned upright
+- No-face image -> 422
+- Segmentation regions are intelligently cropped( ie no overlaps, correctly reached the boundaries) 
+- Segmentation regions are beautifully presented (dashed outline, transparent fill) 
+- Segmentation regions are smoothed
+- Handle obscured faces
+- Original image and segmentation map dimensions miss match
+- Incomplete landmarks
+- Unconventional face elements Resulting image with regions overlaid on the face: [(1, forehead), (2, left under eye), (3, right under eye), (4, lower face (cheeks and mouth)), (5, nose), (6, right ear), (7, left ear)]
